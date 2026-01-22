@@ -48,3 +48,5 @@ def api_requete_api():
     result = function(argument) # exemple : remplacer par api_data() pour prendre la dernière donnée de la DB
     return result
 ```
+
+[<-- retour au début](home)
