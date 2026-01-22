@@ -1,4 +1,4 @@
-## [Installation](installation.md)
+## [Installation](Installation.md)
 
 
 ## [Comment utiliser l'api](use_api.md)
