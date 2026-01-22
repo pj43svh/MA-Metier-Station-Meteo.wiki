@@ -1,7 +1,7 @@
-## [Installation](installation.md)
+## [Installation](installation)
 
 
-## [Comment utiliser l'api](use_api.md)
+## [Comment utiliser l'api](use_api)
 
 
 
