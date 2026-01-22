@@ -1,11 +1,9 @@
 ## [Installation](installation.md)
 
-***
 
 ## [Comment utiliser l'api](use_api.md)
 
 
-***
 
 ## Fonctionnement du code
 ```
@@ -36,6 +34,9 @@ Station meteo/
 │           └── statistical.js          # Fichier qui gère les graphiques en fonction de la date
 
 ```
+
+***
+
 description détaillée de chaque fichier :
 
 - `main.py` : Au lancement du programme, le fichiers `main.py` va lancer le serveur et va initialisé les blueprint. Les blueprints serevnt à séparer les différentes parties de l'application. Par exemple : quand on va sur /api/quelquechose, ça va aller dans `api.py` puis sur les routes définies dans là bas.
